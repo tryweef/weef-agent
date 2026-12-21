@@ -29,13 +29,13 @@ The first time Claude connects, Weef asks if you want to edit together. You deci
 
 ## How it connects
 
-Weef Agent is a small program that ships inside the Weef app (`WeefAgent.exe`). It talks to the open Weef through a local pipe on your PC: there is no web address, no account to link and no token to paste. This plugin adds one script, `scripts/weef-agent.ps1`, that Claude Code runs to start it:
+Weef Agent is a small program that ships inside the Weef app (`WeefAgent.exe`). It talks to the open Weef through a local pipe on your PC: there is no web address, no account to link and no token to paste. This plugin adds one short batch file, `scripts/weef-agent.cmd`, that Claude Code runs to start it. It needs nothing but Windows itself: no Node.js, no PowerShell script and no download.
 
-1. It looks for the Weef installation, first in the install location recorded in the Windows registry, then in `%LOCALAPPDATA%\Programs\Weef`, then in `%ProgramFiles%\Weef`.
+1. It looks for the Weef installation, first in the install location recorded in the Windows registry (read with the built-in `reg query`), then in `%LOCALAPPDATA%\Programs\Weef`, then in `%ProgramFiles%\Weef`.
 2. It starts `resources\WeefAgent.exe` from there and hands it Claude's input and output untouched.
-3. If Weef is not installed, it answers Claude with a short message saying where to get Weef (https://weef.gg). Nothing else.
+3. If Weef is not installed, it prints one short message saying where to get Weef (https://weef.gg) and stops. Nothing else.
 
-The script does not download, install or write anything, does not open Weef, and makes no network calls. The command line passes `-ExecutionPolicy Bypass` only to this one run, because Windows blocks local scripts by default; it changes no setting of your PC.
+The file does not download, install or write anything, does not open Weef, and makes no network calls. It changes no setting of your PC.
 
 ## What data it uses
 
@@ -47,7 +47,7 @@ Weef's privacy policy: https://weef.gg/privacy. Terms: https://weef.gg/terms.
 
 ## Troubleshooting
 
-- "Weef is not installed": install Weef from https://weef.gg, open it, then restart Claude Code or run `/mcp` and reconnect.
+- "Weef is not installed" (the `weef` server shows as not connected in `/mcp`, with that message): install Weef from https://weef.gg, open it, then restart Claude Code or run `/mcp` and reconnect.
 - "Weef is not open": open Weef. Weef Agent connects by itself when Weef is running.
 - Weef works with one assistant at a time. If you connected Claude to Weef by hand before, remove that entry so two copies do not compete (`claude mcp remove weef`).
 
