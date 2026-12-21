@@ -1,0 +1,26 @@
+{
+  "name": "weef",
+  "displayName": "Weef",
+  "version": "0.1.0",
+  "description": "Let Claude edit on your Weef timeline: read your moments, cut clips, build vertical edits and export, all on your own PC",
+  "author": {
+    "name": "Weef",
+    "url": "https://weef.gg"
+  },
+  "homepage": "https://weef.gg",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "editing",
+    "gaming",
+    "clips",
+    "recording",
+    "windows"
+  ],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://weef.gg/privacy",
+  "termsOfServiceUrl": "https://weef.gg/terms",
+  "network": {
+    "hosts": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "weef": {
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${CLAUDE_PLUGIN_ROOT}/scripts/weef-agent.ps1"
+      ]
+    }
+  }
+}
