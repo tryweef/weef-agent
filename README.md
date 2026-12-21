@@ -17,7 +17,13 @@ The Weef server is local and runs only in Claude Code on Windows; it does not lo
 
 ## Install
 
-Add the plugin from the Claude directory. To try a local copy for one session, run `claude --plugin-dir <this folder>`.
+In Claude Code, version 2.1.275 or later:
+
+```
+/plugin install weef --marketplace tryweef/weef-agent
+```
+
+Then open Weef and ask Claude for an edit.
 
 The first time Claude connects, Weef asks if you want to edit together. You decide what Claude can do in Weef, under Settings › Connections, and you can change it anytime.
 

@@ -1,0 +1,18 @@
+{
+  "name": "weef",
+  "owner": {
+    "name": "Weef",
+    "email": "support@weef.gg"
+  },
+  "metadata": {
+    "description": "Edit in Weef with Claude"
+  },
+  "plugins": [
+    {
+      "name": "weef",
+      "source": "./",
+      "description": "Let Claude edit on your Weef timeline, on your own PC",
+      "homepage": "https://weef.gg"
+    }
+  ]
+}
